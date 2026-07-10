@@ -1,0 +1,66 @@
+{
+  "data": {
+    "rlm-kanban-org-alpha": {
+      "realms": {
+        "rlm-kanban-org-alpha": {
+          "realmId": "rlm-kanban-org-alpha",
+          "name": "Org Alpha"
+        }
+      },
+      "members": [
+        {
+          "realmId": "rlm-kanban-org-alpha",
+          "email": "alex.morgan@example.com",
+          "name": "Alex Morgan",
+          "roles": ["admin"],
+          "invite": false
+        },
+        {
+          "realmId": "rlm-kanban-org-alpha",
+          "email": "sam.rivera@example.com",
+          "name": "Sam Rivera",
+          "roles": ["editor"],
+          "invite": false
+        },
+        {
+          "realmId": "rlm-kanban-org-alpha",
+          "email": "jordan.lee@example.com",
+          "name": "Jordan Lee",
+          "roles": ["viewer"],
+          "invite": false
+        }
+      ]
+    },
+    "rlm-kanban-org-beta": {
+      "realms": {
+        "rlm-kanban-org-beta": {
+          "realmId": "rlm-kanban-org-beta",
+          "name": "Org Beta"
+        }
+      },
+      "members": [
+        {
+          "realmId": "rlm-kanban-org-beta",
+          "email": "alex.morgan@example.com",
+          "name": "Alex Morgan",
+          "roles": ["admin"],
+          "invite": false
+        },
+        {
+          "realmId": "rlm-kanban-org-beta",
+          "email": "riley.chen@example.com",
+          "name": "Riley Chen",
+          "roles": ["editor"],
+          "invite": false
+        },
+        {
+          "realmId": "rlm-kanban-org-beta",
+          "email": "casey.kim@example.com",
+          "name": "Casey Kim",
+          "roles": ["viewer"],
+          "invite": false
+        }
+      ]
+    }
+  }
+}

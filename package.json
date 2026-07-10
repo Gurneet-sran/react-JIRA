@@ -1,0 +1,40 @@
+{
+  "name": "react-kanban",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "cloud:create": "dexie-cloud create",
+    "cloud:seed": "dexie-cloud import cloud/roles.json && dexie-cloud import cloud/demoUsers.json && dexie-cloud import cloud/orgSeed.json",
+    "cloud:whitelist": "dexie-cloud whitelist http://localhost:5173",
+    "cloud:sync-env": "node scripts/sync-cloud-env.mjs",
+    "cloud:setup": "powershell -ExecutionPolicy Bypass -File scripts/cloud-setup.ps1"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@tailwindcss/vite": "^4.3.2",
+    "dexie": "^4.4.4",
+    "dexie-cloud-addon": "^4.4.13",
+    "dexie-react-hooks": "^4.4.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^7.18.1",
+    "tailwindcss": "^4.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "dexie-cloud": "^3.0.4",
+    "oxlint": "^1.71.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.1"
+  }
+}

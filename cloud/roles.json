@@ -1,0 +1,43 @@
+{
+  "roles": {
+    "admin": {
+      "displayName": "Admin",
+      "description": "Full access including user management",
+      "sortOrder": 1,
+      "permissions": {
+        "manage": "*"
+      }
+    },
+    "editor": {
+      "displayName": "Editor",
+      "description": "Create, edit, and delete tasks and comments",
+      "sortOrder": 2,
+      "permissions": {
+        "add": ["tasks", "comments"],
+        "update": {
+          "tasks": "*",
+          "comments": "*"
+        },
+        "manage": ["tasks", "comments"]
+      }
+    },
+    "contributor": {
+      "displayName": "Contributor",
+      "description": "Create and edit tasks/comments, cannot delete",
+      "sortOrder": 3,
+      "permissions": {
+        "add": ["tasks", "comments"],
+        "update": {
+          "tasks": ["title", "description", "status", "priority", "position"],
+          "comments": ["body"]
+        }
+      }
+    },
+    "viewer": {
+      "displayName": "Viewer",
+      "description": "Read-only access to the board",
+      "sortOrder": 4,
+      "permissions": {}
+    }
+  }
+}
